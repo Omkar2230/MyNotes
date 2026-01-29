@@ -1,2 +1,6 @@
 Day 1:
 Git is a version control system.
+
+
+Day 2:
+Learned how git commit tracks history.
